@@ -1,0 +1,11 @@
+lockfile: false
+minimumReleaseAge: 20160
+minimumReleaseAgeExclude:
+    - '@types/node@26.6.11'
+    - '@vitest/coverage-v8@5.1.2'
+    - '@vitest/istanbul-lib-coverage@2.1.1'
+    - '@vitest/istanbul-lib-report@2.1.1'
+    - '@vitest/mocker@5.1.2'
+    - '@vitest/spy@5.1.2'
+    - vitest@5.1.2
+minimumReleaseAgeStrict: false
